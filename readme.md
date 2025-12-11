@@ -1,0 +1,2 @@
+le code main correspond a l'entrainement du modele de machine learning avec le dataset student.
+Les codes train et api correspondent à l'entrainement et au déployement du modele de deep learning avec le dataset COCO.
